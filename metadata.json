@@ -1,0 +1,5 @@
+{
+  "name": "Intent-to-System Engine",
+  "description": "A strategic reasoning engine that converts vague human intent into actionable, constraint-aware execution roadmaps.",
+  "requestFramePermissions": []
+}
